@@ -21,3 +21,6 @@
 !.loadenv
 !.autoload
 
+
+# .config (exclusions live in .config/.gitignore)
+!.config/**

@@ -1,0 +1,17 @@
+# theme = Solarized Dark Patched
+theme = dark: solarized-dark, light: solarized-light
+# theme = dark: Catppuccin Mocha, light: Catppuccin Latte
+font-size = 14
+background-blur-radius = 35
+mouse-hide-while-typing = true
+window-decoration = false
+macos-option-as-alt = true
+background-opacity = 0.85
+# background = #031219
+# font-family = "MesloLGS NF"
+font-family = "JetBrains Mono" 
+# font-family = "FiraCode Nerd Font Mono"
+cursor-style = block
+cursor-style-blink = true
+command = /bin/zsh
+env = SHELL=/bin/zsh

@@ -1,0 +1,117 @@
+# rcmd configuration file
+# Edit this file to customise rcmd's behaviour. Changes are picked up within a few seconds.
+# Full settings reference: run `rcmd config help`
+stages: []
+appKeyAssignments:
+  i: {app: /Applications/iTerm.app, launchIfNotRunning: true, whenAlreadyFocusedAction: CycleWindows}
+  f: {app: /System/Library/CoreServices/Finder.app, launchIfNotRunning: true, whenAlreadyFocusedAction: CycleWindows}
+  d: {app: /Applications/Dia.app, launchIfNotRunning: true, whenAlreadyFocusedAction: CycleWindows}
+  a: {app: /Applications/Antigravity.app, launchIfNotRunning: true, whenAlreadyFocusedAction: CycleWindows}
+  k: {app: /Applications/Visual Studio Code.app, launchIfNotRunning: true, whenAlreadyFocusedAction: CycleWindows}
+  x: {app: /Applications/Xcode.app, launchIfNotRunning: true, whenAlreadyFocusedAction: Hide}
+  s: {app: /Applications/Slack.app, launchIfNotRunning: true, whenAlreadyFocusedAction: Hide}
+  u: {app: /Applications/Upwork.app, launchIfNotRunning: true, whenAlreadyFocusedAction: Hide}
+  r: {app: /System/Applications/Reminders.app, launchIfNotRunning: true, whenAlreadyFocusedAction: Hide}
+  t: {app: /Applications/Telegram.app, launchIfNotRunning: true, whenAlreadyFocusedAction: Hide}
+  n: {app: /System/Applications/Notes.app, launchIfNotRunning: true, whenAlreadyFocusedAction: Hide}
+  m: {app: /System/Applications/Mail.app, launchIfNotRunning: true, whenAlreadyFocusedAction: Hide}
+  g: {app: /Applications/Ghostty.app, launchIfNotRunning: true, whenAlreadyFocusedAction: FollowGlobal}
+windowKeyAssignments: {}
+ignoredApps: []
+appsWhereRcmdIsPaused: []
+ignoredKeys: [w, j]
+searchPins: {}
+triggers:
+  triggerKeys: [rcmd]
+  windowTriggerKeys: [ralt]
+  assignKeyTriggerKeys: [rcmd, ralt]
+  hideOnFocusTriggerKeys: [rcmd, lshift]
+  enableAssignHotkey: true
+  enableHideOthersHotkey: false
+  alwaysHideOthers: false
+appSwitcher:
+  showAppSwitcher: false
+  appSwitcherOSDDelay: 150
+  appSwitcherFeatures: [runningApps]
+  switcherScreenPlacement: {position: bottomRight, offsetX: 0, offsetY: 0}
+  osdSize: {width: 400, height: 600}
+  actionKeys: {hideKey: minus, actionKey: equal, exposeKey: period, enableHideAndActionKeys: true}
+  hideOnlyFocusedAppOnMinus: false
+  appSort: name
+  appSortReverse: false
+windowSwitcher:
+  showWindowSwitcher: true
+  windowSwitcherOSDDelay: 0
+  windowSwitcherAppearance: clean
+  windowKeyMode: mixed
+  osdLook:
+    density: clean
+    backgroundStyle:
+      glass: {opacity: 2.2e-1}
+    accentColor: system
+    foregroundColor: adaptive
+    keycapColor: adaptive
+    keycapStyle: plaintext
+    searchBarStyle: clean
+    cornerRadius: 1.4e+1
+    appIconSize: 2e+1
+    iconStyle: native
+    fontStyle: rounded
+    focusStyle: bar
+    rowSeparationStyle: none
+  windowSwitcherFeatures: [lastWindow, windows, windowActions, bottomActions]
+  windowSwitcherDimFocused: false
+  windowSwitcherPlacement: {mirrorAppSwitcher: true}
+  osdSize: {width: 480, height: 420}
+  actionKeys: {windowMinimizeKey: minus, windowAssignKey: equal, enableWindowMinimizeAndAssignKeys: true}
+  minimizeOnlyFocusedWindowOnMinus: true
+stageSwitcher:
+  stageTriggerKeys: [capsLock]
+  actionKeys: {stageAssignKey: equal, stageCloseKey: minus, stageRepositionKey: section, stageCloseAction: close}
+  stageReopenClosedItems: true
+  stageSwitcherOSDDelay: 80
+  showStageSwitcher: true
+  stageSwitcherPlacement: {mirrorAppSwitcher: true}
+tabCycle:
+  enableTabCycle: true
+  tabCycleScope: auto
+  tabCycleSearchScope: allWindows
+  tabCycleInclude: [minimized, hidden]
+  tabCycleFocusOnKeyUp: true
+  hijackCommandTab: false
+  stickyAppSwitcher: false
+  stickyAppSwitcherScope: rcmdOnly
+  windowCycleKey: grave
+  enableWindowCycleKey: true
+  hijackWindowCycleHotkey: true
+spaces: {spaceMode: single, createMissingSpaces: true, osdOnActiveSpaceOnly: false, enableInstantSpaceSwitching: true}
+general:
+  whenAlreadyFocusedAction: Hide
+  focusBehaviour: allWindows
+  focusBehaviourSingle: allWindows
+  focusBehaviourMulti: sameSpaceWindow
+  focusOnKeyUp: true
+  activationMode: adaptive
+  searchMatchMode: anchored
+  searchOptionalPrefixes:
+  - google
+  - microsoft
+  - adobe
+  - apple
+  - amazon
+  - affinity
+  - jetbrains
+  - nvidia
+  - parallels
+  - elgato
+  - logitech
+  - synology
+  - wondershare
+  - the
+  - 4k
+  - 8k
+  - 3d
+  showMenubarAppsInSearch: true
+  enableStickySpaceSearch: true
+  hidePerAppSettings: true
+overrideUserDefaults: false

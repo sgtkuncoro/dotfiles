@@ -1,0 +1,47 @@
+onboarding = false
+[ui]
+agent_panel_sort = "priority"
+
+show_agent_labels_on_pane_borders = true
+status_indicators = "dots"
+[theme]
+name = "solarized"
+auto_switch = true
+dark_name = "solarized"
+light_name = "solarized-light"
+
+[keys]
+#prefix = "option+b"
+# Mirrors ~/.config/rex/init.lua (ctrl+a prefix)
+prefix = "ctrl+a"
+new_tab = ["prefix+c", "prefix+ctrl+c"]
+zoom = "prefix+z"
+focus_pane_left = "prefix+h"
+focus_pane_down = "prefix+j"
+focus_pane_up = "prefix+k"
+focus_pane_right = "prefix+l"
+previous_tab = "prefix+shift+h"
+rename_tab = ["prefix+r", "prefix+ctrl+r"]
+split_horizontal = "prefix+|"
+goto = "prefix+\""
+resize_pane_left = "prefix+,"
+resize_pane_right = "prefix+."
+# moved to free up the keys rex uses
+swap_pane_left = "prefix+alt+h"
+swap_pane_down = "prefix+alt+j"
+swap_pane_up = "prefix+alt+k"
+swap_pane_right = "prefix+alt+l"
+resize_mode = "prefix+alt+r"
+new_worktree = "prefix+t"
+open_worktree = "prefix+shift+o"
+remove_worktree = "prefix+d"
+
+[ui.sound]
+enabled = true
+
+[ui.toast]
+delivery = "herdr"
+
+[experimental]
+pane_history = true
+switch_ascii_input_source_in_prefix = true

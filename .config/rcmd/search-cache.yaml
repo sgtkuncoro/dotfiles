@@ -1,0 +1,24 @@
+# rcmd search cache
+# Learned query -> app overrides, written automatically when you pick an app in
+# the switcher. Safe to delete or edit. Values are bundle identifiers.
+searchQueryAppSelections:
+  code:
+    bundleID: com.anthropic.claude-code-url-handler
+    count: 1
+    lastPickedAt: 2026-07-31T18:55:12Z
+  item:
+    bundleID: com.googlecode.iterm2
+    count: 1
+    lastPickedAt: 2026-07-31T18:55:17Z
+  mail:
+    bundleID: com.apple.mail
+    count: 2
+    lastPickedAt: 2026-07-31T18:58:11Z
+  saf:
+    bundleID: com.apple.Safari
+    count: 1
+    lastPickedAt: 2026-07-31T18:54:35Z
+  slack:
+    bundleID: com.tinyspeck.slackmacgap
+    count: 1
+    lastPickedAt: 2026-07-31T18:58:04Z

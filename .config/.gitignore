@@ -1,0 +1,10 @@
+gh/
+raycast/
+ymir/
+opencode/
+fish/fish_variables
+.DS_Store
+herdr/*.log
+herdr/*.sock*
+herdr/session*.json
+iterm2/AppSupport
