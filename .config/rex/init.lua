@@ -180,4 +180,5 @@ rex.bind("repeat/.", "pane.resize", { amount = 20, direction = "right" })
 for index = 1, 9 do
   rex.bind("ctrl+a>" .. index, "client.tab.goto", { index = index })
 end
-rex.bind("ctrl+a>p", "pane.new_floating")
+rex.bind("ctrl+a>shift+p", "pane.new_floating")
+rex.bind("ctrl+a>p", "pane.float")
